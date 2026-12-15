@@ -1,0 +1,4 @@
+id,username,password_hash,role
+1,admin,$2b$12$hOX2ghVwtPa0U7.yseNiu.aU8DlgR.JREZkgKiGkgL3QZ/axqyU0O,admin
+2,kasir1,$2b$12$lrh/KJyQwVrBprV4E9OFS.J5eA/YbmuWmey9pYYIWobWtiUZWaY8O,kasir
+3,kasir2,$2b$12$oaYAu7dV28hcUr1F1Od2aOn0mAT5pC4tJ2TkBq8KOrSVYaWceg4wy,kasir

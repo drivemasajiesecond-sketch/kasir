@@ -1,0 +1,31 @@
+id,code,name,category,buy_price,sell_price,stock,min_stock,lead_time_days
+1,MIK-001,Indomie Goreng Original,Makanan Instan,2800,3500,4,40,2
+2,MIK-002,Indomie Kuah Soto,Makanan Instan,2800,3500,186,35,2
+3,MIK-003,Mie Sedaap Goreng,Makanan Instan,2700,3500,188,25,3
+4,MIK-004,Pop Mie Rasa Ayam 75g,Makanan Instan,4800,6000,34,20,2
+5,MNM-001,Air Mineral Aqua 600ml,Minuman,2600,3500,6,50,1
+6,MNM-002,Teh Botol Sosro 450ml,Minuman,4200,5500,142,30,2
+7,MNM-003,Kopi Kapal Api Spesial Sachet,Minuman,1500,2000,94,40,2
+8,MNM-004,Susu UHT Ultra Milk Cokelat 250ml,Minuman,6000,7500,115,25,2
+9,MNM-005,Teh Kotak Melati 300ml,Minuman,3800,5000,106,20,2
+10,SBK-001,Beras Raja Platinum 5kg,Sembako,65000,75000,130,15,4
+11,SBK-002,Minyak Goreng Bimoli 1L,Sembako,16000,19000,110,25,3
+12,SBK-003,Gula Pasir Gulaku 1kg,Sembako,15000,18000,143,20,3
+13,SBK-004,Telur Ayam Negeri 1kg,Sembako,24000,28500,5,25,2
+14,SBK-005,Tepung Terigu Segitiga Biru 1kg,Sembako,11000,13500,109,15,3
+15,SNK-001,Chitato Sapi Panggang 68g,Snack,9500,12000,101,15,3
+16,SNK-002,Oreo Vanilla Roll 133g,Snack,8200,10500,120,15,3
+17,SNK-003,Wafer Tango Cokelat 110g,Snack,6800,8500,68,15,2
+18,SNK-004,Permen Kopiko Sak,Snack,650,1000,152,40,2
+19,SNK-005,Biskuit Roma Kelapa 300g,Snack,10500,13000,15,15,3
+20,KRT-001,Sabun Mandi Lifebuoy Total 10,Kebutuhan Rumah,3800,4800,104,20,3
+21,KRT-002,Sabun Cuci Sunlight Jeruk Nipis 400ml,Kebutuhan Rumah,7800,9500,117,20,3
+22,KRT-003,Sampo Pantene Renteng Sachet,Kebutuhan Rumah,800,1200,209,50,2
+23,KRT-004,Pasta Gigi Pepsodent Fresh Cool 120g,Kebutuhan Rumah,11500,14500,89,15,4
+24,KRT-005,Tisu Wajah Paseo Smart 250s,Kebutuhan Rumah,13500,16500,80,15,4
+25,KRT-006,Detergen Rinso Anti Noda 770g,Kebutuhan Rumah,19000,23500,111,15,3
+26,ROK-001,Rokok Sampoerna A Mild 16,Rokok & Lainnya,32000,36500,109,30,2
+27,ROK-002,Rokok Gudang Garam Surya 16,Rokok & Lainnya,28500,33000,179,25,2
+28,ROK-003,Rokok Djarum Super 12,Rokok & Lainnya,21500,25000,146,20,2
+29,ROK-004,Baterai ABC Alkaline AA Isi 2,Rokok & Lainnya,12500,15500,15,10,5
+30,ROK-005,Korek Api Gas Tokai Original,Rokok & Lainnya,3200,4500,165,25,3

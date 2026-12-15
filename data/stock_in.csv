@@ -1,0 +1,305 @@
+id,product_id,qty,datetime,note
+1,1,1080,2026-09-17 06:00:00,Stok awal pembukaan sistem
+2,2,840,2026-09-17 06:00:00,Stok awal pembukaan sistem
+3,3,528,2026-09-17 06:00:00,Stok awal pembukaan sistem
+4,4,432,2026-09-17 06:00:00,Stok awal pembukaan sistem
+5,5,1440,2026-09-17 06:00:00,Stok awal pembukaan sistem
+6,6,672,2026-09-17 06:00:00,Stok awal pembukaan sistem
+7,7,720,2026-09-17 06:00:00,Stok awal pembukaan sistem
+8,8,576,2026-09-17 06:00:00,Stok awal pembukaan sistem
+9,9,456,2026-09-17 06:00:00,Stok awal pembukaan sistem
+10,10,288,2026-09-17 06:00:00,Stok awal pembukaan sistem
+11,11,600,2026-09-17 06:00:00,Stok awal pembukaan sistem
+12,12,432,2026-09-17 06:00:00,Stok awal pembukaan sistem
+13,13,624,2026-09-17 06:00:00,Stok awal pembukaan sistem
+14,14,288,2026-09-17 06:00:00,Stok awal pembukaan sistem
+15,15,384,2026-09-17 06:00:00,Stok awal pembukaan sistem
+16,16,360,2026-09-17 06:00:00,Stok awal pembukaan sistem
+17,17,336,2026-09-17 06:00:00,Stok awal pembukaan sistem
+18,18,528,2026-09-17 06:00:00,Stok awal pembukaan sistem
+19,19,192,2026-09-17 06:00:00,Stok awal pembukaan sistem
+20,20,384,2026-09-17 06:00:00,Stok awal pembukaan sistem
+21,21,408,2026-09-17 06:00:00,Stok awal pembukaan sistem
+22,22,672,2026-09-17 06:00:00,Stok awal pembukaan sistem
+23,23,240,2026-09-17 06:00:00,Stok awal pembukaan sistem
+24,24,216,2026-09-17 06:00:00,Stok awal pembukaan sistem
+25,25,336,2026-09-17 06:00:00,Stok awal pembukaan sistem
+26,26,912,2026-09-17 06:00:00,Stok awal pembukaan sistem
+27,27,768,2026-09-17 06:00:00,Stok awal pembukaan sistem
+28,28,600,2026-09-17 06:00:00,Stok awal pembukaan sistem
+29,29,120,2026-09-17 06:00:00,Stok awal pembukaan sistem
+30,30,480,2026-09-17 06:00:00,Stok awal pembukaan sistem
+31,1,850,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+32,2,624,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+33,3,420,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+34,5,1117,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 1h)
+35,6,490,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+36,7,545,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+37,8,461,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+38,9,335,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+39,10,218,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+40,11,459,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+41,12,349,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+42,13,453,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+43,14,235,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+44,15,287,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+45,16,294,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+46,17,262,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+47,18,419,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+48,20,311,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+49,21,321,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+50,22,538,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+51,23,173,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+52,24,154,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+53,25,271,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+54,26,655,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+55,27,620,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+56,28,448,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+57,30,390,2026-09-26 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+58,1,852,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+59,2,621,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+60,3,398,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+61,5,1137,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 1h)
+62,6,485,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+63,7,545,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+64,8,411,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+65,9,354,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+66,10,207,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+67,11,469,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+68,12,340,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+69,13,483,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+70,14,222,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+71,15,273,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+72,16,284,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+73,17,257,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+74,18,417,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+75,20,307,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+76,21,322,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+77,22,515,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+78,23,195,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+79,24,162,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+80,25,240,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+81,26,697,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+82,27,556,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+83,28,491,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+84,30,367,2026-10-05 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+85,1,854,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+86,2,652,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+87,3,408,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+88,5,1096,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 1h)
+89,6,542,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+90,7,529,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+91,8,454,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+92,9,370,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+93,10,212,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+94,11,492,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+95,12,325,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+96,13,452,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+97,14,218,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+98,15,281,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+99,16,261,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+100,17,276,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+101,18,378,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+102,20,310,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+103,21,317,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+104,22,507,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+105,23,174,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+106,24,159,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+107,25,272,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+108,26,687,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+109,27,553,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+110,28,476,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+111,30,360,2026-10-14 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+112,1,813,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+113,2,630,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+114,3,424,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+115,5,1057,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 1h)
+116,6,514,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+117,7,561,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+118,8,441,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+119,9,352,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+120,10,221,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+121,11,432,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+122,12,342,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+123,13,480,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+124,14,206,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+125,15,291,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+126,16,259,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+127,17,261,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+128,18,433,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+129,20,312,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+130,21,316,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+131,22,500,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+132,23,179,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+133,24,165,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+134,25,269,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+135,26,658,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+136,27,602,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+137,28,494,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+138,30,383,2026-10-23 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+139,1,830,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+140,2,658,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+141,3,399,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+142,5,1098,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 1h)
+143,6,505,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+144,7,581,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+145,8,468,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+146,9,334,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+147,10,225,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+148,11,472,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+149,12,318,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+150,13,511,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+151,14,210,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+152,15,308,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+153,16,287,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+154,17,246,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+155,18,384,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+156,20,287,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+157,21,326,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+158,22,552,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+159,23,178,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+160,24,173,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+161,25,260,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+162,26,670,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+163,27,596,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+164,28,462,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+165,30,386,2026-11-01 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+166,1,832,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+167,2,620,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+168,3,376,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+169,5,1170,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 1h)
+170,6,497,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+171,7,579,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+172,8,420,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+173,9,346,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+174,10,229,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+175,11,438,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+176,12,309,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+177,13,487,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+178,14,223,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+179,15,315,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+180,16,293,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+181,17,248,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+182,18,419,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+183,20,278,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+184,21,331,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+185,22,519,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+186,23,178,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+187,24,159,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+188,25,257,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+189,26,735,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+190,27,619,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+191,28,456,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+192,30,351,2026-11-10 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+193,1,843,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+194,2,624,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+195,3,403,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+196,5,1051,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 1h)
+197,6,531,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+198,7,516,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+199,8,430,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+200,9,375,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+201,10,219,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+202,11,435,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+203,12,308,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+204,13,499,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+205,14,218,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+206,15,309,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+207,16,260,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+208,17,260,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+209,18,402,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+210,20,284,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+211,21,331,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+212,22,528,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+213,23,177,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+214,24,172,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+215,25,271,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+216,26,721,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+217,27,615,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+218,28,492,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+219,30,343,2026-11-19 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+220,1,810,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+221,2,599,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+222,3,415,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+223,5,1157,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 1h)
+224,6,479,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+225,7,580,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+226,8,461,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+227,9,344,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+228,10,206,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+229,11,452,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+230,12,329,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+231,13,507,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+232,14,225,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+233,15,279,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+234,16,258,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+235,17,240,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+236,18,379,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+237,20,290,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+238,21,315,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+239,22,546,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+240,23,175,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+241,24,172,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+242,25,263,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+243,26,689,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+244,27,572,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+245,28,485,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+246,30,387,2026-11-28 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+247,1,887,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+248,2,639,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+249,3,407,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+250,4,347,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+251,5,1032,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 1h)
+252,6,516,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+253,7,587,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+254,8,428,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+255,9,368,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+256,10,206,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+257,11,457,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+258,12,328,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+259,13,507,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+260,14,220,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+261,15,311,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+262,16,272,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+263,17,265,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+264,18,398,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+265,20,279,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+266,21,306,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+267,22,515,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+268,23,195,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+269,24,169,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 4h)
+270,25,244,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+271,26,721,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+272,27,547,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+273,28,460,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 2h)
+274,30,364,2026-12-07 06:15:00,Pengiriman rutin supplier (Lead Time 3h)
+275,1,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+276,2,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+277,3,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+278,4,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+279,5,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+280,6,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+281,7,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+282,8,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+283,9,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+284,10,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+285,11,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+286,12,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+287,13,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+288,14,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+289,15,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+290,16,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+291,17,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+292,18,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+293,19,15,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+294,20,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+295,21,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+296,22,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+297,23,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+298,24,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+299,25,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+300,26,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+301,27,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+302,28,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+303,29,15,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
+304,30,10,2026-09-19 08:00:00,Penyesuaian stok masuk batch awal
